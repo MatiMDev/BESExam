@@ -1,0 +1,47 @@
+{
+  "n_hours": 8784,
+  "price_eur_per_mwh": {
+    "min": -60.049999,
+    "p25": 40.4975005,
+    "median": 67.900002,
+    "mean": 70.6444478332195,
+    "p75": 95.1525025,
+    "max": 936.280029
+  },
+  "battery_params": {
+    "E_nom_kWh": 1000.0,
+    "P_max_kW": 500.0,
+    "SOC_min": 0.1,
+    "SOC_max": 0.9,
+    "SOC0": 0.5,
+    "eta_ch": 0.95,
+    "eta_dis": 0.95
+  },
+  "lifetime": {
+    "lifetime_EFC_assumed": 3000
+  },
+  "cases": [
+    {
+      "name": "CaseA_FixedThreshold",
+      "threshold_description": "Fixed",
+      "threshold_value_info": "median=67.9",
+      "throughput_kWh": 502748.7024347573,
+      "EFC_per_year": 251.37435121737866,
+      "expected_lifetime_years": 11.934391816314298,
+      "revenue_EUR": 5253.027775897796,
+      "MAE_kW": 445.45636756454695,
+      "RMSE_kW": 468.019602493796
+    },
+    {
+      "name": "CaseB_DailyThreshold",
+      "threshold_description": "Daily",
+      "threshold_value_info": "median/day",
+      "throughput_kWh": 1185554.5378335034,
+      "EFC_per_year": 592.7772689167517,
+      "expected_lifetime_years": 5.060922807452175,
+      "revenue_EUR": 7041.437727672625,
+      "MAE_kW": 371.0408912862217,
+      "RMSE_kW": 420.5611689153831
+    }
+  ]
+}
